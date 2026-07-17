@@ -5,6 +5,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
+	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	<PackageId>WgConfig</PackageId>
+	<Version>1.0.0</Version>
   </PropertyGroup>
 
   <ItemGroup>
